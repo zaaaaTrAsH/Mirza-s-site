@@ -26,6 +26,8 @@ window.ASSIGNMENTS = [
     pages: pages("materi-4", 3), download: "assets/downloads/Materi_4.docx" },
   { id: "materi-5", title: "Materi #5", desc: "Merangkum materi 5",
     pages: pages("materi-5", 2), download: "assets/downloads/Materi_5.docx" },
+  { id: "materi-11", title: "Materi #11", desc: "Merangkum materi 11",
+    pages: pages("materi-11", 4), download: "assets/downloads/Materi_11.docx" },
   { id: "input-output", title: "Input&Output", desc: "",
     pages: pages("input-output", 4), download: "assets/downloads/Input_dan_Output_Komputer.pdf" },
   { id: "uts-tti", title: "UTS TTI", desc: "",

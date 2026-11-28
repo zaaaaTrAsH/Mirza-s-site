@@ -69,9 +69,12 @@
         (a.desc ? '<span>' + a.desc + '</span>' : '') +
       '</a>';
     };
-    el.innerHTML =
-      '<div class="cards-row">' + A.slice(0, 3).map(card).join("") + '</div>' +
-      '<div class="cards-row">' + A.slice(3).map(card).join("") + '</div>';
+    // rows of 3 cards; a short last row is centered
+    var rows = "";
+    for (var i = 0; i < A.length; i += 3) {
+      rows += '<div class="cards-row">' + A.slice(i, i + 3).map(card).join("") + '</div>';
+    }
+    el.innerHTML = rows;
   });
 
   // ---------- Assignment viewer ----------

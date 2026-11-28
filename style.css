@@ -144,11 +144,8 @@ a { color: inherit; }
 
 /* ---------- Cards (two rows: 3 + 3, like the mockup) ---------- */
 .cards { display: flex; flex-direction: column; align-items: center; gap: 6.7vw; }
-.cards-row { display: flex; justify-content: center; }
-.cards-row:nth-child(1) { gap: 8.9vw; }
-.cards-row:nth-child(2) { gap: 4.2vw; }
-.cards.big .cards-row:nth-child(1) { gap: 11.9vw; }
-.cards.big .cards-row:nth-child(2) { gap: 5.6vw; }
+.cards-row { display: flex; justify-content: center; gap: 8.9vw; }
+.cards.big .cards-row { gap: 11.9vw; }
 
 .card {
   width: clamp(120px, 13.9vw, 190px);
